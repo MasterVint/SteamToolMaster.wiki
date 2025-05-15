@@ -1,12 +1,11 @@
 ## Listed in no particular order
 1. Allow for Settings to be parsed before loading functions
- 2. Allow for Aliases being added when using "AddFunktion"
- 3. Only Serialize ToolSettings when a change has been made
- 4. User customization for clearing the screen
- 5. Ability to print out all settings from ToolSettings
- 6. Ability to customize prices used for kitmaker
- 7. User customization for printing out total cost for kitmaker (which items cost how much)
- 8. Ability to add, remove or edit aliases for functions using the program
- 9. Function to restore saved data to default.
- 10. Ability to store previous user inputs
+2. Allow for Aliases being added when using "AddFunktion"
+3. Only Serialize ToolSettings when a change has been made
+4. User customization for clearing the screen
+5. Ability to print out all settings from ToolSettings 6. Ability to customize prices used for kitmaker
+7. User customization for printing out total cost for kitmaker (which items cost how much)
+8. Ability to add, remove or edit aliases for functions using the program
+9. Function to restore saved data to default.
+10. Ability to store previous user inputs
 11. Allow for user to price an item in c xx.yy format like 1 60.66 = 1 key 60.66 refined when using tradeprice
