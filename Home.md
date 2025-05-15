@@ -1,3 +1,4 @@
+SteamToolMaster is a program made to be useful to trading whilst remaining generally lightweight.
 # Core Functions
 
 ### SetKey
