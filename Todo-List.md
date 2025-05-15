@@ -13,3 +13,4 @@
 12. Function to calculate the cost of an item on certain site in keys <br>
 something like "stmarket 120 2.22" which would mean "120 / (2.22/1.15)" which is item cost divided by money per key after steam market fee = item cost in keys)
 13. Add support for linux and macOS
+14. Add functionality for getting help directly from a function and inforce that as a standard```>stmtool tradeprice help```
