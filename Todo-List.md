@@ -11,3 +11,4 @@
 11. Allow for user to price an item in c xx.yy format like 1 60.66 = 1 key 60.66 refined when using tradeprice
 12. Function to calculate the cost of an item on certain site in keys <br>
 something like "stmarket 120 2.22" which would mean "120 / (2.22/1.15)" which is item cost divided by money per key after steam market fee = item cost in keys)
+13. Add support for linux and macOS
