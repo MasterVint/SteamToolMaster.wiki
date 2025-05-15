@@ -1,5 +1,3 @@
-# Core Functions
-
 ### SetKey
 Sets the programs current metal key price
 ```
