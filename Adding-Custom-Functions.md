@@ -1,6 +1,4 @@
 
-# THIS CURRENTLY REFERS TO A BETA VERSION OF THE PROGRAM
-
 ## Why you should read this
 This guide is meant to provide a decent standard for how your custom functions and modifications should be written. This in part to help avoid multiple custom functions from conflicting but also to help you understand the general structure of the program.
 ## Function limitations
