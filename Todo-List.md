@@ -6,6 +6,7 @@
 5. Ability to print out all settings from ToolSettings 
 6. Ability to customize prices used for kitmaker
 7. User customization for printing out total cost for kitmaker (which items cost how much)
+
 8.~Ability to add, remove or edit aliases for functions using the program~
 9. Function to restore saved data to default.
 10. Ability to store previous user inputs and results
