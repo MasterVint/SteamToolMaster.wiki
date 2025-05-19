@@ -1,6 +1,6 @@
 ## Listed in no particular order
 1. Allow for Settings to be parsed before loading functions
-2. Allow for Aliases being added when using "AddFunktion"
+2. ~Allow for Aliases being added when using "AddFunktion"~
 3. Only Serialize ToolSettings when a change has been made
 4. User customization for clearing the screen
 5. Ability to print out all settings from ToolSettings 
