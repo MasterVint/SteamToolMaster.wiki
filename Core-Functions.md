@@ -1,4 +1,4 @@
-SteamToolMaster is a program made to be useful to trading whilst remaining generally lightweight.
+SteamToolMaster is a program made to be useful to trading whilst remaining generally lightweight. These are the functions provided by the standard distribution.
 
 ### SetKey
 Sets the programs current metal key price
