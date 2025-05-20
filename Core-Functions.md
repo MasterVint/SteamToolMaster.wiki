@@ -11,7 +11,7 @@ New key price is 70.11 Refined
 ```
 
 ### TradePrice
-Calculate the cost of multiple different items denoted in keys and refined
+Calculate the cost of multiple different items denoted in keys and metal
 ```
 >stmtool tradeprice
 Current Key price is 70.11 Refined
