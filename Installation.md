@@ -13,7 +13,7 @@ D:\somewhere_else>stmtool
 'stmtool' is not recognized as an internal or external command,
 operable program or batch file.
 ```
-To fix this we will need to add the folder where our program is located to the system or user's path variables. <br>
+To fix this we will need to add the folder where our program is located to the system or user's path variables. In our case we will need to add "D:\windows_stmtool_1_2_0" since that's the location of our program<br>
 
 >On windows go unto "Environment Variables", find "System Variables" and find then Select "PATH" and click "Edit" then "New" and enter your new folder's path and click "OK" on all windows. This will allow windows to find your program from anywhere on your computer.
 
