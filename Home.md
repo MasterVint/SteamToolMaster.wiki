@@ -6,3 +6,7 @@ Is a how-to guide for customizing and creating functions as well as providing so
 ### Core Functions
 [Core Functions](https://github.com/MasterVint/SteamToolMaster/wiki/Core-Functions)
 Lists all functions provided by the standard program as well as a guide on how to use them.
+### Installation
+- Windows
+- Linux (Not supported yet)
+- Macos (Not supported yet)
