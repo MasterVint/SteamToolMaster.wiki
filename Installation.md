@@ -1,11 +1,20 @@
 ## Windows
-Download the latest version of SteamToolMaster from https://github.com/MasterVint/SteamToolMaster/releases <br>
+1. Download the latest version of SteamToolMaster from https://github.com/MasterVint/SteamToolMaster/releases <br>
 It should be named something like "*windows_stmtool_x_y_z.zip*"
 
-Extract this .zip file to a new empty folder* the folder name doesn't matter
+2. Extract this .zip file to a new empty folder* the folder name doesn't matter
 
-voila, you have a functioning version of the program, but right now
-// this page is not done
+Now you should have a functioning version of the program, but you'll need to be in the same directory for the computer to be able to find the program
+```
+D:\windows_stmtool_1_2_0>stmtool
+usage: stmtool [ tradeprice ] [ kitmaker ] [ setkey ] [ editalias ]
+
+D:\somewhere_else>stmtool
+'stmtool' is not recognized as an internal or external command,
+operable program or batch file.
+```
+To fix this we will need to add the folder where our program is located to the system or user's path variables.
+3. 
 
 
 
