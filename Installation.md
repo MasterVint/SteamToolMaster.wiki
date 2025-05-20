@@ -17,8 +17,9 @@ To fix this we will need to add the folder where our program is located to the s
 
 >On windows go unto "Environment Variables", find "System Variables" and find then Select "PATH" and click "Edit" then "New" and enter your new folder's path and click "OK" on all windows. This will allow windows to find your program from anywhere on your computer.
 
-Open up a new commandline and call<br>
-```>stmtool
+Open up a new commandline and call stmtool, now independent of commandline directory, it should work as expected<br>
+```
+>stmtool
 usage: stmtool [ tradeprice ] [ kitmaker ] [ setkey ] [ editalias ]
 ```
 
