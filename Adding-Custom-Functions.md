@@ -23,6 +23,7 @@ Settings.AddFunktion(Funktion("tradeprice", TradePrice));
 //Settings.cfg is dependant on the Functions already being loaded
 Settings.ParseToolSettings();
 
+// Check user input against function names and aliases and execute the matching function
 Settings.ExecuteAliasMatch(_strdup(argv[1]), Settings, argc, argv);
 }
 
