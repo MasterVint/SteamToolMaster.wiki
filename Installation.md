@@ -27,5 +27,5 @@ usage: stmtool [ tradeprice ] [ kitmaker ] [ setkey ] [ editalias ]
 
 
 
-*We extract to an empty folder because when you're trying to call steamtoolmaster in your commandline ```>stmtool`` what actually happens is that it looks for all file names in that folder, so lets say you have an file called "supercool.exe" in the same folder,  if you now type "supercool" in commandline, it will trigger and execute that .exe file.
+*We extract to an empty folder because when you're trying to call steamtoolmaster in your commandline ```>stmtool``` what actually happens is that it looks for all file names in that folder, so lets say you have an file called "supercool.exe" in the same folder,  if you now type "supercool" in commandline, it will trigger and execute that .exe file.
 
