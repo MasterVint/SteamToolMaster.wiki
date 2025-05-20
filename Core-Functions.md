@@ -32,6 +32,7 @@ Reclaimed: 1
 ```
 
 ### Kitmaker
+calculate the cost of crafting a kit from a specialized/professional killstreak fabricator
 ```
 >stmtool kitmaker
 Current Key price is 70.11 Refined
@@ -44,6 +45,9 @@ Press enter when you've pasted the input and saved Kitmaker_input.txt
 ```
 
 ### EditAlias
+Edit the aliases used by the program. <br>
+Q: What is an Alias? <br>
+A: Let's explain with an example: trp, trade and price is shown under "TradePrice" here, which means that calling "stmtool trp", "stmtool trade" or "stmtool price" all trigger the function TradePrice, just like "stmtool tradeprice" would.
 ```
 >stmtool editalias
 Functions and their respective aliases:
