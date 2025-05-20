@@ -18,6 +18,7 @@ You can then add or "load" a function into ToolSettings like this:
 int main(int argc, const char* argv[]) {
 ToolSettings Settings;
 
+//Add a function, with its "true name" as well as the function itself
 Settings.AddFunktion(Funktion("tradeprice", TradePrice));
 
 //Settings.cfg is dependant on the Functions already being loaded
