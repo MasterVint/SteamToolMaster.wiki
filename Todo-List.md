@@ -1,5 +1,5 @@
 ## Listed in no particular order
-3. Only Serialize ToolSettings when a change has been made
+1. Only Serialize ToolSettings when a change has been made
 4. User customization for clearing the screen
 5. Ability to print out all settings from ToolSettings 
 6. Ability to customize prices used for kitmaker
